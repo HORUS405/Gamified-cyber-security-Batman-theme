@@ -72,3 +72,16 @@ Pick one day a week (e.g., Sunday night) to clean the Bat-Cave. This takes about
 |Source code review on an open-source router|`03-Wayne-RnD`|Case File|
 |Writing a custom fuzzer or low-level payload|`06-Ace-Chemicals`|Build Log|
 |Finishing a university electronics module|`05-Wayne-Tech-Training`|Training Arc|
+
+<img width="1112" height="791" alt="Screenshot 2026-08-10 073737" src="https://github.com/user-attachments/assets/e687a204-6794-4252-85a4-ab71c586747d" />
+<img width="1037" height="820" alt="Screenshot 2026-08-10 073726" src="https://github.com/user-attachments/assets/bfe0b6d2-1509-4f6d-a5fc-7390346fbf04" />
+<img width="973" height="703" alt="Screenshot 2026-08-10 073712" src="https://github.com/user-attachments/assets/24b3b719-35f5-49d5-a19e-28836b0815b5" />
+<img width="1179" height="710" alt="Screenshot 2026-08-10 073707" src="https://github.com/user-attachments/assets/882c1874-6536-4dd1-99c5-c13c16088935" />
+<img width="1149" height="835" alt="Screenshot 2026-08-10 073701" src="https://github.com/user-attachments/assets/3a3dfacd-99b5-4f87-b879-62bc44ddb876" />
+<img width="1160" height="796" alt="Screenshot 2026-08-10 073652" src="https://github.com/user-attachments/assets/69ed7d72-9ec4-48b4-812c-29c80ff36545" />
+<img width="1202" height="799" alt="Screenshot 2026-08-10 073644" src="https://github.com/user-attachments/assets/c082098a-39cd-43d1-bf56-6c7fd2dbd3ec" />
+<img width="1153" height="770" alt="Screenshot 2026-08-10 073631" src="https://github.com/user-attachments/assets/5be9b86e-d024-4e5b-9c3d-daa5ad95dd00" />
+<img width="1145" height="844" alt="Screenshot 2026-08-10 073622" src="https://github.com/user-attachments/assets/c7e38eff-c16a-4689-a6ce-dce107711bd0" />
+<img width="1124" height="533" alt="Screenshot 2026-08-10 073554" src="https://github.com/user-attachments/assets/e3f80e95-ec95-45fd-bfdd-a1e760b10e6e" />
+<img width="1148" height="783" alt="Screenshot 2026-08-10 073547" src="https://github.com/user-attachments/assets/210f93a5-11f8-488d-a199-2bd072c34ab6" />
+
