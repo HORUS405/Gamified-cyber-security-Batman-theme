@@ -1,0 +1,9 @@
+# Local Obsidian workspace state
+.obsidian/workspace.json
+.obsidian/workspace-mobile.json
+.trash/
+
+# OS artifacts
+.DS_Store
+Thumbs.db
+*:Zone.Identifier
